@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Ficha de Atendimento</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Ficha de Atendimento - Enjoy</h1>
+
+  <!-- Aqui entra o mailto -->
+  <form action="mailto:seuemail@exemplo.com" method="POST" enctype="text/plain">
+    <h2>Dados do Aluno</h2>
+    Nome: <input type="text" name="nome"><br>
+    Data de Nascimento: <input type="date" name="nascimento"><br>
+    Endereço: <input type="text" name="endereco"><br>
+    Telefone: <input type="text" name="telefone"><br>
+    E-mail: <input type="email" name="email"><br>
+
+    <h2>Qualificação Profissional</h2>
+    Estuda? <input type="radio" name="estuda" value="Sim"> Sim
+    <input type="radio" name="estuda" value="Não"> Não<br>
+
+    Faz ou fez Informática?
+    <input type="checkbox" name="informatica" value="Windows"> Windows
+    <input type="checkbox" name="informatica" value="Pacote Office"> Pacote Office
+    <input type="checkbox" name="informatica" value="Web Designer"> Web Designer<br>
+
+    <h2>Dados dos Responsáveis</h2>
+    Nome da Mãe: <input type="text" name="mae"><br>
+    Nome do Pai: <input type="text" name="pai"><br>
+
+    <h2>Indique um Amigo</h2>
+    Nome: <input type="text" name="amigo1"><br>
+    Telefone: <input type="text" name="telAmigo1"><br>
+
+    <button type="submit">Enviar</button>
+  </form>
+</body>
+</html>
